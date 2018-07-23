@@ -60,6 +60,7 @@ A user opens the web app, signs in (or creates an account), then views recent re
 * View reviews for an album
 * Browse reviews
 * Build a nicer frontend
+* Start figuring out live server stuff
 * Share reviews?
 ​
 ## Week 6 - Polish
