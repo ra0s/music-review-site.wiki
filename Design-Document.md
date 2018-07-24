@@ -18,7 +18,7 @@ A user opens the web app, signs in (or creates an account), then views recent re
   * Username
   * Review body text
   * Rating
-  * Recommended?
+  * Recommended or not?
 * User model
   * Username
   * Password
@@ -50,13 +50,14 @@ A user opens the web app, signs in (or creates an account), then views recent re
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
-* Search albums
-* Sign up/log in
-* Write a review
+* Search albums - complete, results displayed into /search/results
+* Sign up/log in - complete
+* Write a review - needs improvements
 * View user profile
 ​* Read a review
 
 ## Week 5 - Finish Features
+* Make sure pages flow together well and are all interconnected
 * View reviews for an album
 * Browse reviews
 * Build a nicer frontend
