@@ -45,6 +45,11 @@ A user opens the web app, signs in (or creates an account), then views recent re
 * GET /sign-up - displays sign up form
 * POST /sign-up - sends user account information to database
 ​
+## Design Elements
+* Color Scheme
+* Font family
+* Text displays (cards, boxes, etc)
+* Logo
 ## Other
 * Spotify API - search for albums
 
@@ -53,8 +58,8 @@ A user opens the web app, signs in (or creates an account), then views recent re
 * Search albums - complete, results displayed into /search/results
 * Sign up/log in - complete
 * Write a review - complete
-* Read a review - not done
-* Browse reviews
+* Read a review - complete
+* Browse reviews - somewhat done (needs more functionality)
 
 ## Week 5 - Finish Features
 * Make sure pages flow together well and are all interconnected
