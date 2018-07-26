@@ -25,12 +25,12 @@ A user opens the web app, signs in (or creates an account), then views recent re
   * Reviews (possibly)
 ​
 ## Views
-* Home
-* Reviews
-* Search Albums/Write a review
-* Profile
-* Sign Up
-* View an album's reviews​
+* Home - in progress 
+* Reviews - not started
+* Search Albums/Write a review - mostly complete
+* Profile - not started
+* Sign Up - complete
+* View an album's reviews​ - not started
 
 ## Routes
 * GET /home - displays home page
@@ -47,19 +47,19 @@ A user opens the web app, signs in (or creates an account), then views recent re
 ​
 ## Other
 * Spotify API - search for albums
-​
+
 # Weekly Milestone
 ## Week 4 - Usable Build
 * Search albums - complete, results displayed into /search/results
 * Sign up/log in - complete
-* Write a review - needs improvements
-* View user profile
-​* Read a review
+* Write a review - complete
+* Read a review - not done
+* Browse reviews
 
 ## Week 5 - Finish Features
 * Make sure pages flow together well and are all interconnected
+* View user profile - not done
 * View reviews for an album
-* Browse reviews
 * Build a nicer frontend
 * Start figuring out live server stuff
 * Share reviews?
