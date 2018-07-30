@@ -13,12 +13,12 @@ A user opens the web app, signs in (or creates an account), then views recent re
   * Album name
   * Artist name
   * Link to album art
-  * Array of reviews
 * Review model
   * Username
   * Review body text
   * Rating
-  * Recommended or not?
+  * Summary
+  * Recommended or not
 * User model
   * Username
   * Password
@@ -26,11 +26,11 @@ A user opens the web app, signs in (or creates an account), then views recent re
 ​
 ## Views
 * Home - in progress 
-* Reviews - not started
+* Reviews - mostly complete
 * Search Albums/Write a review - mostly complete
-* Profile - not started
+* Profile - in progress
 * Sign Up - complete
-* View an album's reviews​ - not started
+* View an album's reviews​ - mostly complete
 
 ## Routes
 * GET /home - displays home page
@@ -64,8 +64,8 @@ A user opens the web app, signs in (or creates an account), then views recent re
 ## Week 5 - Finish Features
 * Make sure pages flow together well and are all interconnected
 * View user profile - not done
-* View reviews for an album
-* Build a nicer frontend
+* View reviews for an album - complete
+* Build a nicer frontend/QOL stuff
 * Start figuring out live server stuff
 * Share reviews?
 ​
