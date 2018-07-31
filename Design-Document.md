@@ -59,13 +59,13 @@ A user opens the web app, signs in (or creates an account), then views recent re
 * Sign up/log in - complete
 * Write a review - complete
 * Read a review - complete
-* Browse reviews - somewhat done (needs more functionality)
+* Browse reviews - somewhat done (could use more functionality)
 
 ## Week 5 - Finish Features
-* Make sure pages flow together well and are all interconnected
-* View user profile - not done
+* Make sure pages flow together well and are all interconnected -in progress 
+* View user profile - done (could use more functionality)
 * View reviews for an album - complete
-* Build a nicer frontend/QOL stuff
+* Build a nicer frontend/QOL stuff - in progress
 * Start figuring out live server stuff
 * Share reviews?
 ​
